@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (en caso de compilar Tailwind a futuro)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Vercel CLI
+.vercel/
+
+# Local env
+.env
+.env.local

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Página no encontrada — DGH Power Solutions</title>
+<meta name="robots" content="noindex" />
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<meta name="theme-color" content="#08090B" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: {
+    ink: { 950:'#08090B',900:'#0E0F12',800:'#15171B',700:'#1C1F25',600:'#262A31',500:'#3A3F48',400:'#5A6069',300:'#8A8F98',200:'#B8BCC4',100:'#E4E6EA' },
+    amber: { DEFAULT:'#F4B400', 400:'#FFC52B', 500:'#F4B400', 600:'#D49600' },
+  },
+  fontFamily: {
+    display: ['"Space Grotesk"','system-ui','sans-serif'],
+    sans: ['Inter','system-ui','sans-serif'],
+    mono: ['"JetBrains Mono"','ui-monospace','monospace'],
+  },
+  letterSpacing: { tightest: '-0.04em' },
+}}}
+</script>
+
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; background: #08090B; color: #E4E6EA; min-height: 100vh; display:flex; flex-direction:column; }
+  .font-display { font-family: 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.025em; }
+  .font-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(244,180,0,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(244,180,0,0.04) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+  a:focus-visible { outline: 2px solid #F4B400; outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<header class="border-b border-ink-800">
+  <nav class="max-w-[1280px] mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2.5">
+      <span class="w-9 h-9 rounded-md bg-amber flex items-center justify-center">
+        <svg viewBox="0 0 24 24" fill="none" class="w-5 h-5"><path d="M13 2 L4 14 H11 L9 22 L20 9 H13 L15 2 Z" fill="#08090B"/></svg>
+      </span>
+      <div class="leading-none">
+        <div class="font-display font-bold text-white text-[17px] tracking-tight">DGH Power Solutions</div>
+        <div class="font-mono text-[9px] text-ink-300 tracking-[0.18em] uppercase mt-0.5">Power Solutions</div>
+      </div>
+    </a>
+  </nav>
+</header>
+
+<main class="flex-1 grid-bg flex items-center">
+  <div class="max-w-[820px] mx-auto px-6 lg:px-10 py-20 text-center">
+    <div class="font-mono text-[11px] text-amber tracking-[0.25em] uppercase mb-6">Error 404</div>
+    <h1 class="font-display font-bold text-white text-[80px] lg:text-[140px] leading-none tracking-tightest">
+      <span class="text-amber">4</span>0<span class="text-amber">4</span>
+    </h1>
+    <p class="text-ink-200 text-[18px] leading-relaxed mt-6 max-w-[480px] mx-auto">
+      La página que buscas no existe o fue movida. Verifica la dirección o regresa al inicio.
+    </p>
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+      <a href="index.html" class="inline-flex items-center gap-2 bg-amber hover:bg-amber-400 text-ink-950 font-medium text-[15px] px-6 py-4 rounded-md transition-colors">
+        ← Volver al inicio
+      </a>
+      <a href="index.html#contacto" class="inline-flex items-center gap-2 border border-ink-500 hover:border-ink-300 text-white text-[15px] px-6 py-4 rounded-md transition-colors">
+        Contactar
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="border-t border-ink-800">
+  <div class="max-w-[1280px] mx-auto px-6 lg:px-10 py-10 font-mono text-[10px] text-ink-300 tracking-widest uppercase text-center">
+    © <span id="cy">2026</span> DGH Power Solutions · Monterrey, NL
+  </div>
+</footer>
+
+<script>document.getElementById('cy').textContent = new Date().getFullYear();</script>
+</body>
+</html>
