@@ -77,40 +77,19 @@ Ya seleccionaste **dghpowersolutions.com**. Pasos:
 
 ## 3. Mejoras técnicas opcionales (sitio ya funciona sin ellas)
 
-### 3.1 Compilar Tailwind para producción
+### 3.1 Tailwind compilado (ya aplicado)
 
-Hoy el sitio usa el CDN de Tailwind (`cdn.tailwindcss.com`). Funciona pero pesa
-~3 MB por carga. Para reducirlo a ~30 KB:
+El sitio ya no usa el CDN de Tailwind. Los estilos salen de `assets/styles.css`
+(unos 20 KB), generado con `tailwind.config.js` y `tailwind.input.css`.
+
+Si cambias o agregas clases de Tailwind en cualquier HTML, vuelve a generar el
+archivo antes de publicar:
 
 ```bash
-# en una terminal, dentro de la carpeta del proyecto
-npm install -D tailwindcss@3
-npx tailwindcss init
-
-# crea un archivo input.css con:
-#   @tailwind base;
-#   @tailwind components;
-#   @tailwind utilities;
-
-# edita tailwind.config.js para que content incluya los HTMLs:
-#   content: ['./*.html']
-# y copia el bloque "extend" con los colores ink/amber del index.html
-
-npx tailwindcss -i input.css -o assets/styles.css --minify
+npx tailwindcss@3 -i tailwind.input.css -o assets/styles.css --minify
 ```
 
-Luego reemplaza estas dos líneas en cada HTML:
-
-```html
-<script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config = { ... }</script>
-```
-
-por:
-
-```html
-<link rel="stylesheet" href="assets/styles.css" />
-```
+Si no lo regeneras, las clases nuevas no tendrán estilo.
 
 ### 3.2 Imágenes faltantes / por reemplazar
 

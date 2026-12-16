@@ -23,19 +23,19 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="DGH Power Solutions" />
-<meta property="og:title" content="DGH Power Solutions — Energía confiable. Cumplimiento garantizado." />
+<meta property="og:title" content="DGH Power Solutions — Energía confiable. Cumplimiento normativo." />
 <meta property="og:description" content="UVIE acreditada por EMA, aprobada por SENER. Auditorías, dictamen NOM-001-SEDE-2012 y subestaciones BT/MT/AT en México." />
 <meta property="og:url" content="https://dghpowersolutions.com/" />
 <meta property="og:image" content="https://dghpowersolutions.com/og-image.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="DGH Power Solutions — Energía confiable. Cumplimiento garantizado." />
+<meta property="og:image:alt" content="DGH Power Solutions — Energía confiable. Cumplimiento normativo." />
 <meta property="og:locale" content="es_MX" />
 <meta property="og:locale:alternate" content="en_US" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="DGH Power Solutions — Energía confiable. Cumplimiento garantizado." />
+<meta name="twitter:title" content="DGH Power Solutions — Energía confiable. Cumplimiento normativo." />
 <meta name="twitter:description" content="UVIE acreditada por EMA, aprobada por SENER. Auditorías, dictamen NOM-001-SEDE y subestaciones BT/MT/AT en México." />
 <meta name="twitter:image" content="https://dghpowersolutions.com/og-image.jpg" />
 
@@ -99,33 +99,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-<script src="https://cdn.tailwindcss.com"></script>
-
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: {
-        ink: {
-          950: '#08090B', 900: '#0E0F12', 800: '#15171B', 700: '#1C1F25',
-          600: '#262A31', 500: '#3A3F48', 400: '#5A6069', 300: '#8A8F98',
-          200: '#B8BCC4', 100: '#E4E6EA',
-        },
-        amber: {
-          DEFAULT: '#F4B400', 400: '#FFC52B', 500: '#F4B400',
-          600: '#D49600', 700: '#A87600',
-        },
-      },
-      fontFamily: {
-        display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
-      },
-      letterSpacing: { tightest: '-0.04em' },
-    }
-  }
-}
-</script>
+<link rel="stylesheet" href="/assets/styles.css" />
+<!-- Vercel Web Analytics: empieza a contar visitas cuando se active en el proyecto de Vercel -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 
 <style>
   html { scroll-behavior: smooth; }
@@ -318,7 +295,7 @@ tailwind.config = {
 
   <div class="absolute top-24 left-6 lg:left-10 z-10 flex items-center gap-2 font-mono text-[11px] text-ink-200 tracking-widest uppercase">
     <span class="w-2 h-2 rounded-full bg-amber pulse-dot" aria-hidden="true"></span>
-    <span data-i18n="hero_badge">UVIE acreditada · Operando 2026</span>
+    <span data-i18n="hero_badge">UVIE acreditada · Desde 2026</span>
   </div>
 
   <div class="relative z-10 max-w-[1280px] mx-auto px-6 lg:px-10 pt-44 pb-32 lg:pt-56 lg:pb-40">
@@ -330,7 +307,7 @@ tailwind.config = {
 
       <h1 class="font-display font-bold text-white text-[52px] sm:text-[68px] lg:text-[92px] leading-[0.95] tracking-tightest">
         <span data-i18n="hero_title_1">Energía confiable.</span><br/>
-        <span class="text-amber-grad" data-i18n="hero_title_2">Cumplimiento garantizado.</span>
+        <span class="text-amber-grad" data-i18n="hero_title_2">Cumplimiento normativo.</span>
       </h1>
 
       <p class="mt-8 text-ink-200 text-[18px] lg:text-[20px] leading-[1.55] max-w-[680px]" data-i18n="hero_sub">
@@ -417,7 +394,7 @@ tailwind.config = {
         <div class="font-mono text-[11px] text-amber tracking-[0.25em] uppercase mb-4 flex items-center gap-3">
           <span class="font-mono">01</span>
           <span class="w-8 h-px bg-amber" aria-hidden="true"></span>
-          <span data-i18n="services_eyebrow">Tres pilares de servicio</span>
+          <span data-i18n="services_eyebrow">Cuatro servicios</span>
         </div>
         <h2 id="servicios-heading" class="font-display font-bold text-white text-[40px] lg:text-[56px] leading-[1.05] tracking-tightest" data-i18n="services_title">
           De la auditoría al dictamen, <span class="text-ink-300">end-to-end.</span>
@@ -710,19 +687,19 @@ tailwind.config = {
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-ink-800 border border-ink-800 rounded-xl overflow-hidden">
       <div class="reveal bg-ink-950 p-8 lg:p-10 metric-card">
         <div class="font-display font-bold text-white text-[56px] lg:text-[80px] leading-none tracking-tightest">
-          <span class="counter" data-target="34.5" data-decimals="1">0</span> <span class="text-amber text-[28px] lg:text-[36px] align-top">kV</span>
+          <span class="counter" data-target="34.5" data-decimals="1">34.5</span> <span class="text-amber text-[28px] lg:text-[36px] align-top">kV</span>
         </div>
         <div class="font-mono text-[10px] text-ink-300 tracking-widest uppercase mt-3" data-i18n="metric1">Demostrado en obra · Capacidad hasta 230 kV</div>
       </div>
       <div class="reveal bg-ink-950 p-8 lg:p-10 metric-card">
         <div class="font-display font-bold text-white text-[56px] lg:text-[80px] leading-none tracking-tightest">
-          <span class="counter" data-target="48">0</span> <span class="text-amber text-[28px] lg:text-[36px] align-top">hrs</span>
+          <span class="counter" data-target="48">48</span> <span class="text-amber text-[28px] lg:text-[36px] align-top">hrs</span>
         </div>
         <div class="font-mono text-[10px] text-ink-300 tracking-widest uppercase mt-3" data-i18n="metric2">Respuesta a cotización</div>
       </div>
       <div class="reveal bg-ink-950 p-8 lg:p-10 metric-card">
         <div class="font-display font-bold text-white text-[56px] lg:text-[80px] leading-none tracking-tightest">
-          <span class="counter" data-target="100">0</span><span class="text-amber">%</span>
+          <span class="counter" data-target="100">100</span><span class="text-amber">%</span>
         </div>
         <div class="font-mono text-[10px] text-ink-300 tracking-widest uppercase mt-3" data-i18n="metric3">Cumplimiento NOM-001-SEDE</div>
       </div>
@@ -751,21 +728,21 @@ tailwind.config = {
     </div>
   </div>
 
-  <div class="overflow-hidden no-scrollbar" aria-hidden="true">
+  <div class="overflow-hidden no-scrollbar">
     <div class="marquee-track flex gap-3 whitespace-nowrap">
-      <div class="flex gap-3 shrink-0">
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Manufactura automotriz</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Centros comerciales</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Hoteles &amp; Resorts</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Hospitales</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Logística &amp; Distribución</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Alimentos &amp; Bebidas</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Desarrolladores inmobiliarios</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Centros de datos</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Retail</div>
-        <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Parques industriales</div>
+      <div class="flex gap-3 shrink-0" role="list" aria-label="Sectores">
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Manufactura automotriz</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Centros comerciales</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Hoteles &amp; Resorts</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Hospitales</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Logística &amp; Distribución</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Alimentos &amp; Bebidas</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Desarrolladores inmobiliarios</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Centros de datos</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Retail</div>
+        <div role="listitem" class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Parques industriales</div>
       </div>
-      <div class="flex gap-3 shrink-0">
+      <div class="flex gap-3 shrink-0" aria-hidden="true">
         <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Manufactura automotriz</div>
         <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Centros comerciales</div>
         <div class="px-7 py-5 border border-ink-700 rounded-full font-display text-ink-100 text-[18px]">Hoteles &amp; Resorts</div>
@@ -968,6 +945,9 @@ tailwind.config = {
 
     <div class="mt-14 pt-6 border-t border-ink-800 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] text-ink-300 tracking-widest uppercase">
       <span>© <span id="copyrightYear">2026</span> DGH Power Solutions · <span data-i18n="foot_rights">Todos los derechos reservados</span></span>
+      <!-- PENDIENTE (Daniel): número de aprobación UVIE (SENER) y de acreditación EMA.
+           Cuando los tengas, escríbelos aquí y quita el atributo hidden. -->
+      <span id="uvieNumero" hidden>UVIE No. [por definir] · Acreditación EMA [por definir]</span>
       <span data-i18n="foot_made">Diseñado en Monterrey, NL</span>
     </div>
   </div>
@@ -999,17 +979,17 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xwvypqyw';
 const I18N = {
   es: {
     nav_services:'Servicios', nav_why:'Por qué nosotros', nav_projects:'Proyectos', nav_metrics:'Cifras', nav_contact:'Contacto', nav_cta:'Solicita cotización',
-    hero_badge:'UVIE acreditada · Operando 2026',
+    hero_badge:'UVIE acreditada · Desde 2026',
     hero_eyebrow:'Servicios eléctricos · BT / MT / AT',
     hero_title_1:'Energía confiable.',
-    hero_title_2:'Cumplimiento garantizado.',
+    hero_title_2:'Cumplimiento normativo.',
     hero_sub:'Auditorías, verificación oficial UVIE y construcción de subestaciones para la industria mexicana. Capacidad técnica hasta 230 kV. Cumplimos NOM-001-SEDE-2012 y entregamos dictamen para CFE.',
     hero_cta_primary:'Agenda tu auditoría eléctrica',
     hero_cta_secondary:'Conoce nuestros servicios',
     hero_meta_1_l:'Tensión', hero_meta_1_v:'Hasta 230 kV', hero_meta_2_l:'Acreditación', hero_meta_3_l:'Cobertura', hero_meta_3_v:'Nacional', hero_meta_4_l:'Respuesta', hero_meta_4_v:'< 48 hrs',
     scroll:'Desplaza',
     trust_label:'Cumplimiento & acreditaciones', trust_cfe:'Contraparte habitual',
-    services_eyebrow:'Tres pilares de servicio',
+    services_eyebrow:'Cuatro servicios',
     services_title:'De la auditoría al dictamen, end-to-end.',
     services_desc:'Operamos con un equipo único bajo el mismo estándar técnico. Diseñamos, construimos, verificamos y entregamos puesta en servicio sin terceros intermediarios.',
     srv1_title:'Inspecciones & auditorías eléctricas',
@@ -1064,17 +1044,17 @@ const I18N = {
   },
   en: {
     nav_services:'Services', nav_why:'Why us', nav_projects:'Projects', nav_metrics:'Numbers', nav_contact:'Contact', nav_cta:'Request a quote',
-    hero_badge:'UVIE accredited · Operating 2026',
+    hero_badge:'UVIE accredited · Since 2026',
     hero_eyebrow:'Electrical services · LV / MV / HV',
     hero_title_1:'Reliable power.',
-    hero_title_2:'Compliance guaranteed.',
+    hero_title_2:'Regulatory compliance.',
     hero_sub:'Audits, official UVIE verification and substation construction for Mexican industry. Technical capability up to 230 kV. NOM-001-SEDE-2012 compliant. We deliver the dictamen for CFE.',
     hero_cta_primary:'Schedule your electrical audit',
     hero_cta_secondary:'Explore our services',
     hero_meta_1_l:'Voltage', hero_meta_1_v:'Up to 230 kV', hero_meta_2_l:'Accreditation', hero_meta_3_l:'Coverage', hero_meta_3_v:'Nationwide', hero_meta_4_l:'Response', hero_meta_4_v:'< 48 hrs',
     scroll:'Scroll',
     trust_label:'Compliance & accreditations', trust_cfe:'Frequent counterpart',
-    services_eyebrow:'Three service pillars',
+    services_eyebrow:'Four services',
     services_title:'From audit to dictamen, end-to-end.',
     services_desc:'A single team under one technical standard. We design, build, verify and commission — no intermediaries.',
     srv1_title:'Inspections & electrical audits',
@@ -1197,10 +1177,14 @@ const io = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 /* Counters */
+/* La cifra final ya viene escrita en el HTML; la animación solo corre si el
+   visitante no pidió reducir movimiento. */
+const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const counterIO = new IntersectionObserver((entries) => {
   entries.forEach(e => {
     if (!e.isIntersecting) return;
     const el = e.target;
+    if (reduceMotion) { counterIO.unobserve(el); return; }
     const target = parseFloat(el.dataset.target);
     const decimals = parseInt(el.dataset.decimals || '0', 10);
     const duration = 1600;
